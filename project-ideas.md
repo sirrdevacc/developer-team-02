@@ -1,5 +1,3 @@
-Project Ideas
-
 Our team has selected three possible project ideas.
 
 **1. Student Management System**
@@ -13,7 +11,3 @@ An application that helps teams organize tasks, assign responsibilities, and tra
 **3. Online Book Store**
 
 A platform where users can browse books, search for titles, and manage their orders.
-
-Conclusion:
-
-These project ideas will help our team practice programming, teamwork, and GitHub collaboration.
