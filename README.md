@@ -43,3 +43,4 @@ Our goal is to improve our teamwork and understand version control using Git and
 | project-ideas.md | Project ideas |
 
 | team-rules.md | Team collaboration rules |
+
