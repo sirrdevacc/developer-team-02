@@ -1,0 +1,2 @@
+This is Murad's version.
+Git merge conflict demonstration.
